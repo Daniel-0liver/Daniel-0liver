@@ -15,7 +15,11 @@ jobs:
           node-version: 24
 
       - name: Generate snake animation
-        run: npx --yes generate-snake-animation@1.0.0 --github_user=Daniel-0liver --output=dist/github-contribution-grid-snake.svg
+        run: |
+          npx --yes generate-snake-animation@1.0.0 \
+            --github_user=Daniel-0liver \
+            --output="dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23a855f7" \
+            --output="dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23a855f7"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
