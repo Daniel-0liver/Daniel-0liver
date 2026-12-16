@@ -51,6 +51,14 @@
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Daniel-0liver/Daniel-0liver/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation"/>
+</div>
+
+---
+
 ## 🛠️ Technologies & Tools
 
 ### Programming Languages
